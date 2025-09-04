@@ -1,0 +1,355 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  text-decoration: none;
+}
+.faixa-um,
+.faixa-dois,
+.faixa-tres,
+.bloco-mapa,
+.horarios{
+    position: relative;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+/* SE.TOPO */
+.container-topo{
+  width: 100%;
+  height: 10vh;
+  position: fixed;
+  background-color: #604829;
+  z-index: 1;
+}
+.container-topo img{
+  width: 100px;
+  position: relative;
+  top: 5px;
+  left: 15%;
+}
+.container-topo div{
+  position: absolute;
+  top: 35%;
+  right: 15%;
+}
+.container-topo div a {
+    margin-right: 20px;
+    font-size: 18px;
+    font-family: "Oswald", sans-serif;
+    font-weight: 700;
+    text-decoration: none;
+    text-shadow: 3px 5px 2px #000000;
+    letter-spacing: 2px;
+    color: #c4a47c;
+}
+
+/* SE.BANNER */
+.faixa-um{
+  height: 100vh;
+  background-image: url("./assets/parallax-imagem1.png");
+}
+.faixa-um h1 {
+    top: 45%;
+    right: 0;
+    left: 0;
+    position: absolute;
+    color: #fff;
+    text-align: center;
+    font-weight: 400;
+    font-family: "Fraunces", serif;
+    font-size: 100px;
+}
+
+/* FAIXAS */
+.faixa-dois{
+  background-image: url('./assets/parallax-imagem2.jpg');
+  height: 50vh;
+}
+.faixa-dois h3,
+.faixa-tres h3{
+  width: 500px;
+  padding: 10px;
+  position: relative;
+  top: 45%;
+  right: 0;
+  left: 0;
+  margin: auto;
+  font-size: 24px;
+  font-weight: 400;
+  font-style: italic;
+  font-family: "Fraunces", sans-serif;
+  text-align: center;
+  letter-spacing: 2px;
+  background-color: #604829;
+  color: #fff;
+}
+.faixa-tres{
+  background-image: url('./assets/parallax-imagem3.jpg');
+  height: 50vh;
+}
+.bloco-mapa{
+  background-image: url("./assets/parallax-imagem4.png");
+  height: 100vh;
+}
+.bloco-mapa h2{
+  width: 500px;
+  padding: 10px;
+  position: relative;
+  top: 10%;
+  right: 0;
+  left: 0;
+  margin: 0 auto;
+  font-size: 24px;
+  font-family: "Oswald", serif;
+  letter-spacing: 5px;
+  text-align: center;
+  color: #fff;
+  background-color: #604829; 
+}
+.bloco-mapa iframe{
+  position: absolute;
+  max-width: 1024px;
+  width: 100%;
+  height: 450px;
+  top: 25%;
+  left: 0;
+  right: 0;
+  margin: 0 auto;
+}
+.cartao-contato{
+  width: 500px;
+  padding: 10px;
+  position: absolute;
+  bottom: 8%;
+  right: 0;
+  left: 0;
+  margin: auto;
+  background-color: #604829;
+}
+.cartao-contato p {
+  color: #fff;
+  font-family: "Oswald", sans-serif;
+  line-height: 36px;
+  text-shadow: 0px 6px 8px #000000;
+  text-align: center;
+}
+.texto-infor{
+  padding: 80px 0px;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 34px;
+  letter-spacing: 1px;
+  text-align: center;
+  color: #666;
+}
+.texto-infor h2 {
+  margin-bottom: 30px;
+  font-size: 24px;
+  letter-spacing: 2px;
+  font-family: "Oswald", sans-serif;
+  color: #c4a47c;
+}
+.texto-infor p {
+  max-width: 1024px;
+  padding: 0px 20px;
+  margin: 0 auto;
+  font-family: "Lato", "sans-serif";
+  line-height: 34px;
+  letter-spacing: 1px;
+  color: #666;
+}
+.horarios{
+  height: 80vh;
+  background-image: url('./assets/cafeteria.jpg');
+}
+.horarios h2{
+  position: absolute;
+  margin: 0 auto;
+  top: 20%;
+  right: 0;
+  left: 0;
+  font-family: "Oswald", sans-serif;
+  text-align: center;
+  letter-spacing: 8px;
+  color: white;
+}
+.lista {
+    max-width: 768px;
+    position: absolute;
+    margin: 0 auto;
+    bottom: 20%;
+    right: 0;
+    left: 0;
+    font-family: "Oswald", sans-serif;
+    list-style: none;
+}
+.lista li {
+    position: relative;
+}
+.lista li h3 {
+    margin-bottom: 20px;
+    color: #fff;
+}
+.lista li div {
+    width: 70%;
+    height: 1px;
+    position: absolute;
+    margin: 0 auto;
+    top: 50%;
+    right: 0;
+    left: 0;
+    background-color: #ACACAC;
+}
+.lista li p,
+.texto-marrom {
+    position: absolute;
+    top: 0;
+    right: 0;
+    font-weight: 700;
+    font-family: "Oswald", sans-serif;
+}
+.texto-marrom {
+    color: #c4a47c;
+}
+.lista li p {
+    color: #ACACAC;
+}
+
+/* RODAPÉ */
+.rodape {
+  position: relative;
+  padding: 20px 0;
+  line-height: 34px;
+  letter-spacing: 2px;
+  font-weight: 600;
+  font-family: "Lato", sans-serif;
+  text-align: center;
+  background-color: #000000;
+  color: #fff;
+}
+.rodape span {
+  color: #c4a47c;
+}
+.rodape a {
+  display: inline-block;
+  width: 60px;
+  height: 60px;
+  position: absolute;
+  bottom: 80px;
+  right: 50px;
+  background-image: url("./assets/seta-para-cima.png");
+  background-position: center;
+  background-size: cover;
+  background-color: #c4a47c;
+  border-radius: 4px;
+}
+
+/* RESPONSIVO BÁSICO */
+@media (max-height: 768px) {
+   .container-topo img{
+       width: 70px;
+       top: 0;
+    }
+    .container-topo div {
+        top: 30%;
+    }
+    .bloco-mapa iframe {
+        height: 300px;
+    }
+    .horarios h2 {
+        top: 20%;
+    }
+    .lista {
+        bottom: 5%;
+    }
+}
+
+/* RESPONSIVO COMPLETO */
+
+/* TABLETS GRANDES */
+@media (max-width: 1024px) {
+    .faixa-um h1 { 
+      font-size: 70px; 
+    }
+    .faixa-dois h3, .faixa-tres h3, .bloco-mapa h2 { 
+      width: 80%; 
+      font-size: 20px; 
+      padding: 8px; 
+    }
+    .cartao-contato { 
+      width: 80%; 
+      padding: 8px; 
+    }
+    .lista li div { 
+      width: 90%; 
+    }
+    .lista li p { 
+      font-size: 14px; 
+    }
+}
+
+/* TABLETS MÉDIOS E CELULARES MAIORES */
+@media (max-width: 768px) {
+    .container-topo img { 
+      width: 60px; 
+      left: 10%; 
+    }
+    .container-topo div a { 
+      font-size: 16px; 
+      margin-right: 10px; 
+    }
+    .faixa-um h1 { 
+      font-size: 50px; 
+    }
+    .faixa-dois h3, .faixa-tres h3, .bloco-mapa h2 { 
+      width: 90%; 
+      font-size: 18px; 
+    }
+    .cartao-contato { 
+      width: 90%; 
+      padding: 6px; 
+    }
+    .bloco-mapa iframe { 
+      width: 90%; 
+      height: 250px; 
+    }
+    .lista li div { 
+      width: 100%; 
+    }
+}
+
+/* CELULARES PEQUENOS */
+@media (max-width: 480px) {
+    .container-topo img { 
+      width: 50px; 
+      left: 5%; 
+    }
+    .container-topo div a { 
+      font-size: 14px; 
+      margin-right: 5px; 
+    }
+    .faixa-um h1 { 
+      font-size: 35px; 
+    }
+    .faixa-dois h3, .faixa-tres h3, .bloco-mapa h2 { 
+      font-size: 16px; 
+      padding: 5px; 
+    }
+    .cartao-contato { 
+      width: 95%; 
+      padding: 4px; 
+    }
+    .bloco-mapa iframe { 
+      width: 95%; 
+      height: 200px; 
+    }
+    .lista li p { 
+      font-size: 12px; 
+    }
+    .horarios h2 { 
+      font-size: 20px; 
+      letter-spacing: 4px; 
+    }
+}
