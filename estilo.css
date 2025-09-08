@@ -259,7 +259,7 @@
         height: 300px;
     }
     .horarios h2 {
-        top: 20%;
+        top: 10%;
     }
     .lista {
         bottom: 5%;
@@ -316,7 +316,7 @@
       height: 250px; 
     }
     .lista li div { 
-      width: 100%; 
+      width: 50%; 
     }
 }
 
@@ -353,3 +353,4 @@
       letter-spacing: 4px; 
     }
 }
+
